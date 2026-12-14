@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<section class="hero narrow"><h1>Admin login</h1><form method="post" action="{{url_for('admin_login_post')}}"><label>Admin password<input type="password" name="password" required></label><button>Login</button></form></section>{% endblock %}
